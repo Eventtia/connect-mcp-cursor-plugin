@@ -1,0 +1,31 @@
+{
+  "name": "eventtia",
+  "displayName": "Eventtia",
+  "version": "1.0.0",
+  "description": "Connect to Eventtia — create and manage events, attendees, attendee types, workshops, sessions, speakers, payments, and check-ins — via Eventtia's official remote MCP server.",
+  "author": {
+    "name": "Eventtia",
+    "email": "tech@eventtia.com"
+  },
+  "homepage": "https://docs-connect-api-v4.eventtia.com/reference",
+  "repository": "https://github.com/Eventtia/connect-mcp-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "eventtia",
+    "events",
+    "event-management",
+    "attendees",
+    "registration",
+    "check-in",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "mcp",
+    "events",
+    "event-management",
+    "eventtia"
+  ],
+  "mcpServers": "./mcp.json"
+}
