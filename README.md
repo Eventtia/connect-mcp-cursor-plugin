@@ -48,6 +48,23 @@ One tool per operation in the Eventtia Connect API V4, covering:
 - Write operations (create, update, delete) act on live Eventtia data. Tools are annotated so Cursor can distinguish read-only from destructive calls, but review before confirming.
 - MCP tool inputs and outputs may change as the API evolves. For a stable contract, use the [Eventtia Connect API V4](https://docs-connect-api-v4.eventtia.com/reference) directly.
 
+## Grok Build
+
+This repo also works as a [Grok Build](https://x.ai) plugin. It ships a `.grok-plugin/plugin.json` manifest and a `.mcp.json` with the same single MCP server as above. In Grok Build, open `/plugin`, search for **Eventtia**, and install. On first connection Grok opens the Eventtia sign-in in your browser; authorize with the Eventtia account you want Grok to work with. No API key is needed and nothing should be pasted into chat.
+
+## Network endpoints and credentials
+
+The plugin contains only configuration (no scripts, hooks, skills or binaries). It connects only to Eventtia:
+
+- `https://connect-mcp.eventtia.com/mcp`: Eventtia's hosted MCP server (Streamable HTTP).
+- `https://connect-mcp.eventtia.com/.well-known/oauth-protected-resource`, `/.well-known/oauth-authorization-server`: OAuth discovery metadata.
+- `https://connect-mcp.eventtia.com/register`, `/authorize`, `/token`: OAuth 2.1 dynamic client registration, authorization code + PKCE (S256), token and revocation (scope `api_access`).
+- `https://connect.eventtia.com`: human sign-in and consent screen during authorization.
+
+Credentials: an Eventtia account with API access. The client stores only the OAuth tokens it obtains; tool calls act only on data that account can already reach. The server exposes 51 tools (26 read, 22 write, 3 delete), annotated with `readOnlyHint` / `destructiveHint`.
+
+Source and docs for the server: [Eventtia/connect-mcp-server](https://github.com/Eventtia/connect-mcp-server) · [eventtia.com/mcp-server](https://www.eventtia.com/mcp-server/). Contact: info@eventtia.com.
+
 ## License
 
 MIT

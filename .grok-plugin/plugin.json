@@ -1,0 +1,21 @@
+{
+  "name": "eventtia",
+  "version": "1.0.0",
+  "description": "Eventtia for Grok Build via Eventtia's official remote MCP server at connect-mcp.eventtia.com. Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia. Sign in with your Eventtia account on first connect; no API key needed.",
+  "author": {
+    "name": "Eventtia",
+    "email": "info@eventtia.com",
+    "url": "https://www.eventtia.com"
+  },
+  "homepage": "https://www.eventtia.com/mcp-server/",
+  "repository": "https://github.com/Eventtia/connect-mcp-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "eventtia",
+    "eventtia mcp",
+    "eventtia events",
+    "eventtia attendees",
+    "eventtia check-in"
+  ],
+  "logo": "assets/logo.svg"
+}
